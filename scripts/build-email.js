@@ -142,4 +142,15 @@ const text = [
 ].join('\n');
 
 const out = JSON.stringify(archiveOut ? { subject, html, text, archive: archiveOut } : { subject, html, text }, null, 1);
-if (OUT) { fs.writeFileSync(OUT, out); console.log(`Wrote ${OUT} (${html.length} chars html)`); } else process.stdout.write(out);
+// --out-dir writes email.json, email.html and email.txt into a folder (created if missing),
+// so nothing needs to be split or printed in the shell.
+const OUT_DIR = argVal('--out-dir', null);
+if (OUT_DIR) {
+    fs.mkdirSync(OUT_DIR, { recursive: true });
+    fs.writeFileSync(path.join(OUT_DIR, 'email.json'), out);
+    fs.writeFileSync(path.join(OUT_DIR, 'email.html'), html);
+    fs.writeFileSync(path.join(OUT_DIR, 'email.txt'), text);
+    console.log(`Wrote email.json, email.html and email.txt to ${OUT_DIR} (${html.length} chars html)`);
+    console.log(`subject: ${subject}`);
+    console.log(archiveOut ? `archive photo: ${archiveOut.filename}\narchive contentRef: ${archiveOut.contentRef}` : 'archive photo: none');
+} else if (OUT) { fs.writeFileSync(OUT, out); console.log(`Wrote ${OUT} (${html.length} chars html)`); } else process.stdout.write(out);
