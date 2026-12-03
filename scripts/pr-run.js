@@ -100,6 +100,22 @@ if (cmd === 'status') {
         if (!t) continue;
         for (const m of String(t).matchAll(/\b(model|algorithm|formula)\b|\b(?:19|20)\d\d\b|—/gi)) problems.push(`${where}: remove "${m[0]}" (near "${String(t).slice(Math.max(0, m.index - 30), m.index + 30)}")`);
     }
+    // Injury tags are ESPN's status after the games. A starter who scored anything played, so his tag
+    // cannot be written up as a lineup decision ("ruled out", "on a questionable tag", ...).
+    const lastName = n => n.split(' ').filter(x => !/^(Jr\.?|Sr\.?|II|III|IV|V)$/.test(x)).pop();
+    const playedHurt = d.teams.flatMap(t => ((t.thisWeek || {}).starters || []).filter(p => p.injury && !['ACTIVE', 'NORMAL'].includes(p.injury) && p.pts !== 0).map(p => ({ ...p, owner: t.owner, last: lastName(p.name) })));
+    const TAG_AS_DECISION = /\b(?:had been |was |been )?ruled out\b|\bwho was out\b|\bwas inactive\b|\bon an? \w+ tag\b|\b(?:questionable|doubtful|out) tag\b/i;
+    for (const [where, t] of texts) {
+        if (!t) continue;
+        const mine = where.startsWith('team ') ? playedHurt.filter(p => `team ${p.owner}` === where) : playedHurt;
+        for (const sentence of String(t).split(/(?<=[.!?])\s+/)) {
+            const hit = sentence.match(TAG_AS_DECISION);
+            if (!hit) continue;
+            const full = mine.filter(p => sentence.includes(p.name.replace(/ (Jr\.?|Sr\.?|II|III|IV|V)$/, '')));
+            const who = full.length ? full : mine.filter(p => sentence.includes(p.last));
+            if (who.length) problems.push(`${where}: "${hit[0]}" next to ${who.map(p => `${p.name} (${p.pts} points)`).join(', ')}, who played this week, so the tag came during or after the game. Do not present it as a lineup decision; drop it or call it bad luck.`);
+        }
+    }
     if (problems.length) { console.log('PROBLEMS:\n- ' + problems.join('\n- ')); process.exit(1); }
     console.log(`ok: week ${WEEK} commentary is complete (finalized ${d.finalized}, ${texts.filter(x => x[1]).map(x => String(x[1]).split(/\s+/).length).reduce((a, b) => a + b, 0)} words)`);
 } else if (cmd === 'wait-live') {

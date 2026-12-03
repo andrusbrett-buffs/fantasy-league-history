@@ -48,6 +48,12 @@ const ownerName = (team, members) => {
     const first = m.firstName ? m.firstName[0].toUpperCase() + m.firstName.slice(1).toLowerCase() : '';
     return `${first} ${m.lastName ? m.lastName[0].toUpperCase() + '.' : ''}`.trim();
 };
+// `injury` is ESPN's status when this file is built (after the games), not the status at kickoff.
+// This says what a starter's tag can and cannot be blamed on. Untagged players get no note.
+const injuryTiming = p => ['ACTIVE', 'NORMAL', undefined, null, ''].includes(p.injury) ? undefined
+    : p.pts !== 0 ? 'played this week: the tag is his status after the games (hurt in-game, or he played through it), not a lineup mistake'
+    : p.proj === 0 ? 'ruled out before kickoff (zero projection) and left in the lineup'
+    : 'unclear: zero points but he had a projection (late scratch or hurt early); verify before blaming the manager';
 const stat = (player, sp, src) => { const s = (player.stats || []).find(x => (x.seasonId === undefined || x.seasonId === SEASON) && x.scoringPeriodId === sp && x.statSourceId === src && (sp !== 0 || x.statSplitTypeId === 0)); return s ? (s.appliedTotal || 0) : 0; };
 const r1 = n => Math.round(n * 10) / 10;
 
@@ -164,9 +170,10 @@ function optimalLineup(players, counts) {
                 const better = bench.filter(b => b.eligible.includes(s.slot) && b.proj > s.proj + 2).sort((a, c) => c.proj - a.proj)[0];
                 if (better) receipts.questionableStarts.push({ week: w, teamId: t.id, started: s.name, startedPos: s.pos, startedProj: s.proj, startedPts: s.pts, benched: better.name, benchedProj: better.proj, benchedPts: better.pts, projGap: r1(better.proj - s.proj), ptsGap: r1(better.pts - s.pts) });
             });
-            // injured / inactive starters that scored zero
+            // injured / inactive starters that scored zero. knownBeforeKickoff = ESPN had already zeroed his
+            // projection, so the manager could have seen it; false = late scratch or hurt early, not clearly a mistake
             starters.filter(s => s.pts === 0 && ['OUT', 'INJURY_RESERVE', 'SUSPENSION', 'DOUBTFUL'].includes(s.injury)).forEach(s =>
-                receipts.injuredStarters.push({ week: w, teamId: t.id, player: s.name, pos: s.pos, status: s.injury }));
+                receipts.injuredStarters.push({ week: w, teamId: t.id, player: s.name, pos: s.pos, status: s.injury, proj: s.proj, knownBeforeKickoff: s.proj === 0 }));
             // injury report (current statuses as of the latest week's roster pull)
             if (w === WEEK) {
                 players.filter(p => !['ACTIVE', 'NORMAL', undefined, null, ''].includes(p.injury)).forEach(p =>
@@ -366,7 +373,7 @@ function optimalLineup(players, counts) {
             remaining: t.remaining, divisionFoes: t.divisionFoes,
             games: t.games,
             thisWeek: t.weeks[WEEK] ? { actualLineup: t.weeks[WEEK].actualLineup, optimalLineup: t.weeks[WEEK].optimalLineup, benchLeft: t.weeks[WEEK].benchLeft,
-                starters: t.weeks[WEEK].starters.map(p => ({ name: p.name, pos: p.pos, slot: p.slotName, pts: p.pts, proj: p.proj, injury: p.injury })),
+                starters: t.weeks[WEEK].starters.map(p => ({ name: p.name, pos: p.pos, slot: p.slotName, pts: p.pts, proj: p.proj, injury: p.injury, injuryTiming: injuryTiming(p) })),
                 bench: t.weeks[WEEK].bench.map(p => ({ name: p.name, pos: p.pos, pts: p.pts, proj: p.proj, injury: p.injury })),
                 ir: (t.weeks[WEEK].ir || []).map(p => ({ name: p.name, pos: p.pos, injury: p.injury })) } : null,
             keepers: keepers.filter(k => k.teamId === t.id),
