@@ -3,8 +3,8 @@
  "week": 13,
  "totalWeeks": 14,
  "playoffSpots": 7,
- "generatedAt": "2026-12-08T04:29:59.489Z",
- "finalized": false,
+ "generatedAt": "2026-12-08T13:41:50.381Z",
+ "finalized": true,
  "method": {
   "resultsWeight": 80,
   "projectionWeight": 20,
@@ -237,7 +237,7 @@
      "oppPts": 90.7,
      "won": true,
      "tied": false,
-     "final": false,
+     "final": true,
      "allPlayW": 11,
      "allPlayL": 0,
      "weekRank": 1
@@ -342,7 +342,7 @@
       "pos": "TE",
       "pts": 0,
       "proj": 0,
-      "injury": "OUT"
+      "injury": "QUESTIONABLE"
      },
      {
       "name": "Xavier Worthy",
@@ -458,10 +458,10 @@
    "rank": 2,
    "previousRank": 1,
    "movement": -1,
-   "power": 69.1,
+   "power": 68.4,
    "components": {
     "results": 63.2,
-    "projection": 92.7,
+    "projection": 89.1,
     "resultsWeight": 0.8,
     "projectionWeight": 0.2
    },
@@ -488,7 +488,7 @@
    "allPlayPct": 44.1,
    "expectedWins": 5.7,
    "luck": 2.3,
-   "espnProjectedRank": 3,
+   "espnProjectedRank": 4,
    "draftDayProjectedRank": 12,
    "rosStrength": 31.1,
    "projTotal": 1363.1,
@@ -678,7 +678,7 @@
      "oppPts": 99,
      "won": false,
      "tied": false,
-     "final": false,
+     "final": true,
      "allPlayW": 1,
      "allPlayL": 10,
      "weekRank": 11
@@ -768,7 +768,7 @@
       "pos": "WR",
       "pts": 0,
       "proj": 0,
-      "injury": "OUT"
+      "injury": "QUESTIONABLE"
      },
      {
       "name": "Jordan Addison",
@@ -965,7 +965,7 @@
     "acquisitions": 23,
     "drops": 21,
     "trades": 1,
-    "lineupMoves": 44,
+    "lineupMoves": 48,
     "faabSpent": 71
    },
    "remaining": {
@@ -1145,7 +1145,7 @@
      "oppPts": 97,
      "won": false,
      "tied": false,
-     "final": false,
+     "final": true,
      "allPlayW": 0,
      "allPlayL": 11,
      "weekRank": 12
@@ -1257,7 +1257,7 @@
       "pos": "RB",
       "pts": 0,
       "proj": 0,
-      "injury": "OUT"
+      "injury": "QUESTIONABLE"
      },
      {
       "name": "Steelers D/ST",
@@ -1608,7 +1608,7 @@
      "oppPts": 104,
      "won": false,
      "tied": false,
-     "final": false,
+     "final": true,
      "allPlayW": 2,
      "allPlayL": 9,
      "weekRank": 10
@@ -1698,7 +1698,7 @@
       "pos": "WR",
       "pts": 0,
       "proj": 0,
-      "injury": "OUT"
+      "injury": "QUESTIONABLE"
      },
      {
       "name": "Mike Evans",
@@ -1846,10 +1846,477 @@
    "commentary": "Mark once named a team Team Skeptisass, and the committee would like to borrow it: Marky P lost by 24, posted the tenth-best score of the week and moved up three spots. Rest-of-season projections have clearly seen something the box score did not. What the box score saw was Malik Nabers, Nico Collins, Sam LaPorta and Chris Rodriguez combining for about 13 points, with Mike Evans watching from the bench and the Chargers, the lowest-projected defense anyone started, chipping in 4. Kirk Cousins was the best player in the lineup, a sentence that has rarely ended well for anyone. The Patriots are 2-0 with Tommy DeVito while Drake Maye sits in Mark's IR slot, so somebody is managing without him. Hearn is next, two 7-6 teams from the same division: winner in, loser doing math."
   },
   {
-   "id": 9,
+   "id": 6,
    "rank": 5,
+   "previousRank": 4,
+   "movement": -1,
+   "power": 60.8,
+   "components": {
+    "results": 66.9,
+    "projection": 36.2,
+    "resultsWeight": 0.8,
+    "projectionWeight": 0.2
+   },
+   "name": "Papas McButt Nuggets",
+   "abbrev": "PAPA",
+   "owner": "Jordan P.",
+   "ownerId": "{4CBC676A-4DDF-4494-AF37-6AD651546796}",
+   "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/21baa9f0-a7d5-11f1-bc05-dd37ff031f6c",
+   "division": "Gold",
+   "record": {
+    "wins": 8,
+    "losses": 5,
+    "ties": 0
+   },
+   "pf": 1396.6,
+   "pa": 1303.6,
+   "avg": 107.4,
+   "last3": 104.6,
+   "stdDev": 24,
+   "allPlay": {
+    "w": 73,
+    "l": 70
+   },
+   "allPlayPct": 51,
+   "expectedWins": 6.6,
+   "luck": 1.4,
+   "espnProjectedRank": 3,
+   "draftDayProjectedRank": 3,
+   "rosStrength": 1.8,
+   "projTotal": 1398.4,
+   "benchLeftTotal": 239.4,
+   "lineupEfficiency": 85.3,
+   "transactions": {
+    "acquisitions": 29,
+    "drops": 30,
+    "trades": 1,
+    "lineupMoves": 64,
+    "faabSpent": 79
+   },
+   "remaining": {
+    "games": 1,
+    "avgOppStrength": 35.3,
+    "opponents": [
+     "Hess"
+    ],
+    "rank": 4
+   },
+   "divisionFoes": {
+    "games": 1,
+    "avgStrength": 35.3
+   },
+   "games": [
+    {
+     "week": 1,
+     "pts": 108.9,
+     "proj": 110.1,
+     "opp": 4,
+     "oppPts": 92,
+     "won": true,
+     "tied": false,
+     "final": true,
+     "allPlayW": 5,
+     "allPlayL": 6,
+     "weekRank": 7
+    },
+    {
+     "week": 2,
+     "pts": 122.9,
+     "proj": 111.3,
+     "opp": 9,
+     "oppPts": 96.3,
+     "won": true,
+     "tied": false,
+     "final": true,
+     "allPlayW": 9,
+     "allPlayL": 2,
+     "weekRank": 3
+    },
+    {
+     "week": 3,
+     "pts": 121.7,
+     "proj": 113.7,
+     "opp": 10,
+     "oppPts": 88.1,
+     "won": true,
+     "tied": false,
+     "final": true,
+     "allPlayW": 9,
+     "allPlayL": 2,
+     "weekRank": 3
+    },
+    {
+     "week": 4,
+     "pts": 75.4,
+     "proj": 119.5,
+     "opp": 5,
+     "oppPts": 101.5,
+     "won": false,
+     "tied": false,
+     "final": true,
+     "allPlayW": 0,
+     "allPlayL": 11,
+     "weekRank": 12
+    },
+    {
+     "week": 5,
+     "pts": 105.9,
+     "proj": 111.7,
+     "opp": 13,
+     "oppPts": 101.5,
+     "won": true,
+     "tied": false,
+     "final": true,
+     "allPlayW": 5,
+     "allPlayL": 6,
+     "weekRank": 7
+    },
+    {
+     "week": 6,
+     "pts": 82.3,
+     "proj": 107.9,
+     "opp": 2,
+     "oppPts": 86.7,
+     "won": false,
+     "tied": false,
+     "final": true,
+     "allPlayW": 0,
+     "allPlayL": 11,
+     "weekRank": 12
+    },
+    {
+     "week": 7,
+     "pts": 108,
+     "proj": 102.7,
+     "opp": 1,
+     "oppPts": 83.7,
+     "won": true,
+     "tied": false,
+     "final": true,
+     "allPlayW": 7,
+     "allPlayL": 4,
+     "weekRank": 5
+    },
+    {
+     "week": 8,
+     "pts": 82.8,
+     "proj": 109.6,
+     "opp": 14,
+     "oppPts": 124.2,
+     "won": false,
+     "tied": false,
+     "final": true,
+     "allPlayW": 3,
+     "allPlayL": 8,
+     "weekRank": 9
+    },
+    {
+     "week": 9,
+     "pts": 116.9,
+     "proj": 113.2,
+     "opp": 13,
+     "oppPts": 121.9,
+     "won": false,
+     "tied": false,
+     "final": true,
+     "allPlayW": 8,
+     "allPlayL": 3,
+     "weekRank": 4
+    },
+    {
+     "week": 10,
+     "pts": 157.9,
+     "proj": 114,
+     "opp": 11,
+     "oppPts": 120.7,
+     "won": true,
+     "tied": false,
+     "final": true,
+     "allPlayW": 10,
+     "allPlayL": 1,
+     "weekRank": 2
+    },
+    {
+     "week": 11,
+     "pts": 81.3,
+     "proj": 108.4,
+     "opp": 4,
+     "oppPts": 111.4,
+     "won": false,
+     "tied": false,
+     "final": true,
+     "allPlayW": 1,
+     "allPlayL": 10,
+     "weekRank": 11
+    },
+    {
+     "week": 12,
+     "pts": 135.6,
+     "proj": 114.3,
+     "opp": 3,
+     "oppPts": 107.3,
+     "won": true,
+     "tied": false,
+     "final": true,
+     "allPlayW": 10,
+     "allPlayL": 1,
+     "weekRank": 2
+    },
+    {
+     "week": 13,
+     "pts": 97,
+     "proj": 107.6,
+     "opp": 12,
+     "oppPts": 68.3,
+     "won": true,
+     "tied": false,
+     "final": true,
+     "allPlayW": 6,
+     "allPlayL": 5,
+     "weekRank": 6
+    }
+   ],
+   "thisWeek": {
+    "actualLineup": 97,
+    "optimalLineup": 106.4,
+    "benchLeft": 9.4,
+    "starters": [
+     {
+      "name": "Jaxon Smith-Njigba",
+      "pos": "WR",
+      "slot": "WR",
+      "pts": 4.2,
+      "proj": 21,
+      "injury": "ACTIVE"
+     },
+     {
+      "name": "Stefon Diggs",
+      "pos": "WR",
+      "slot": "WR",
+      "pts": 4.5,
+      "proj": 10.5,
+      "injury": "ACTIVE"
+     },
+     {
+      "name": "Jordyn Tyson",
+      "pos": "WR",
+      "slot": "FLEX",
+      "pts": 4.8,
+      "proj": 6.5,
+      "injury": "ACTIVE"
+     },
+     {
+      "name": "Jordan Love",
+      "pos": "QB",
+      "slot": "QB",
+      "pts": 23.6,
+      "proj": 16.4,
+      "injury": "ACTIVE"
+     },
+     {
+      "name": "Cam Little",
+      "pos": "K",
+      "slot": "K",
+      "pts": 3,
+      "proj": 10.1,
+      "injury": "ACTIVE"
+     },
+     {
+      "name": "49ers D/ST",
+      "pos": "D/ST",
+      "slot": "D/ST",
+      "pts": 7,
+      "proj": 6.8,
+      "injury": "NORMAL"
+     },
+     {
+      "name": "Christian McCaffrey",
+      "pos": "RB",
+      "slot": "RB",
+      "pts": 22.3,
+      "proj": 18,
+      "injury": "ACTIVE"
+     },
+     {
+      "name": "Jordan Mason",
+      "pos": "RB",
+      "slot": "RB",
+      "pts": 11.5,
+      "proj": 10.4,
+      "injury": "ACTIVE"
+     },
+     {
+      "name": "AJ Barner",
+      "pos": "TE",
+      "slot": "TE",
+      "pts": 16.1,
+      "proj": 8,
+      "injury": "ACTIVE"
+     }
+    ],
+    "bench": [
+     {
+      "name": "Jonathan Taylor",
+      "pos": "RB",
+      "pts": 0,
+      "proj": 0,
+      "injury": "ACTIVE"
+     },
+     {
+      "name": "Garrett Wilson",
+      "pos": "WR",
+      "pts": 0,
+      "proj": 0,
+      "injury": "ACTIVE"
+     },
+     {
+      "name": "Tyler Warren",
+      "pos": "TE",
+      "pts": 0,
+      "proj": 0,
+      "injury": "ACTIVE"
+     },
+     {
+      "name": "C.J. Stroud",
+      "pos": "QB",
+      "pts": 11.7,
+      "proj": 15,
+      "injury": "ACTIVE"
+     },
+     {
+      "name": "Buccaneers D/ST",
+      "pos": "D/ST",
+      "pts": 11,
+      "proj": 7.1,
+      "injury": "NORMAL"
+     },
+     {
+      "name": "Dylan Sampson",
+      "pos": "RB",
+      "pts": 9.6,
+      "proj": 7.4,
+      "injury": "ACTIVE"
+     }
+    ],
+    "ir": [
+     {
+      "name": "Seth McGowan",
+      "pos": "RB",
+      "injury": "QUESTIONABLE"
+     },
+     {
+      "name": "TreVeyon Henderson",
+      "pos": "RB",
+      "injury": "INJURY_RESERVE"
+     }
+    ]
+   },
+   "keepers": [
+    {
+     "teamId": 6,
+     "playerId": 4430878,
+     "player": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "cost": 18,
+     "seasonPts": 251,
+     "stillOnTeam": true,
+     "onSomeoneElse": false,
+     "ptsPerDollar": 13.94
+    },
+    {
+     "teamId": 6,
+     "playerId": 4242335,
+     "player": "Jonathan Taylor",
+     "pos": "RB",
+     "cost": 48,
+     "seasonPts": 188,
+     "stillOnTeam": true,
+     "onSomeoneElse": false,
+     "ptsPerDollar": 3.92
+    }
+   ],
+   "draftGrade": {
+    "rank": 4,
+    "grade": "B+",
+    "owner": "Jordan",
+    "team": "Boot Juice'n Boogie",
+    "spent": "$197",
+    "value": "$241",
+    "surplus": "+$44",
+    "starters": "1,847 pts",
+    "best": "Jordyn Tyson $1",
+    "worst": "Jeremiyah Love $43",
+    "ownerKey": "Jordan P."
+   },
+   "nameHistory": [
+    {
+     "year": 2011,
+     "name": "Nard Dog"
+    },
+    {
+     "year": 2012,
+     "name": "The Nard Dog Rises"
+    },
+    {
+     "year": 2013,
+     "name": "Bad News (Milk and) Honeys"
+    },
+    {
+     "year": 2014,
+     "name": "Raise the Roofies!"
+    },
+    {
+     "year": 2015,
+     "name": "Papa Perks Platter del Plo"
+    },
+    {
+     "year": 2016,
+     "name": "MattDÄz Nutz"
+    },
+    {
+     "year": 2017,
+     "name": "Why dont you just call them?"
+    },
+    {
+     "year": 2018,
+     "name": "Ace and Garys Wild Ride"
+    },
+    {
+     "year": 2019,
+     "name": "Chillin with Mahomeez"
+    },
+    {
+     "year": 2020,
+     "name": "King Henrys Troubled Teens"
+    },
+    {
+     "year": 2021,
+     "name": "Papas Portland 8s"
+    },
+    {
+     "year": 2022,
+     "name": "Pleasure Party Table"
+    },
+    {
+     "year": 2023,
+     "name": "Kissy Time Ice Queens"
+    },
+    {
+     "year": 2024,
+     "name": "thank you for the blessings"
+    },
+    {
+     "year": 2025,
+     "name": "boot juice'n boogie"
+    }
+   ],
+   "commentary": "Hudson once said a Perkins update \"tastes way more like a McButt Nugget than a Dino Nugget,\" and the committee has now ranked the flavors: Dino first, McButt fifth. Papa won by 29 and dropped a spot anyway, mostly because the win was a gift. He had the sixth-best score of the week and happened to draw the worst one. Jaxon Smith-Njigba caught two passes on Monday night while Seattle ran for more than 200 yards, and for the second week in a row Papa started the wrong defense, this time benching the Buccaneers a week after they burned him. He still got 22 from Christian McCaffrey and a pair of goal-line touchdowns from AJ Barner, with Jonathan Taylor on a bye, and he's in the playoffs with Hess left on the schedule. Papa, out. Of the top four, anyway."
+  },
+  {
+   "id": 9,
+   "rank": 6,
    "previousRank": 5,
-   "movement": 0,
+   "movement": -1,
    "power": 60.6,
    "components": {
     "results": 69.3,
@@ -1869,7 +2336,7 @@
     "ties": 0
    },
    "pf": 1443.1,
-   "pa": 1433.9,
+   "pa": 1431.9,
    "avg": 111,
    "last3": 105.7,
    "stdDev": 17.6,
@@ -2067,10 +2534,10 @@
      "pts": 95.2,
      "proj": 99.9,
      "opp": 10,
-     "oppPts": 101.6,
+     "oppPts": 99.6,
      "won": false,
      "tied": false,
-     "final": false,
+     "final": true,
      "allPlayW": 5,
      "allPlayL": 6,
      "weekRank": 7
@@ -2168,7 +2635,7 @@
       "pos": "WR",
       "pts": 0,
       "proj": 0,
-      "injury": "OUT"
+      "injury": "QUESTIONABLE"
      },
      {
       "name": "Ray Davis",
@@ -2315,474 +2782,7 @@
      "name": "Cade's Band of Hippies"
     }
    ],
-   "commentary": "Brock Purdy came back from injury on Sunday, threw four touchdowns and scored 29, and Hearn watched every one of them from the wrong side of his own lineup. Caleb Williams was perfectly good in his place. Purdy was eight points better, and Denver Dave lost by six to Hess. Hess! It was Hearn himself who ruled on the commish's trade mess last month with \"Play it as it lies,\" so: it lies on the bench, right next to the Jaguars defense. A man who once named his team BUTT FIRST has now backed into the final week exactly that way, holding the best all-play record in the league and a 7-6 mark that guarantees nothing. He has pulled off a miracle on a Tuesday before. This one needs a Wednesday stat correction, and we hear the commish takes Venmo."
-  },
-  {
-   "id": 6,
-   "rank": 6,
-   "previousRank": 4,
-   "movement": -2,
-   "power": 60.1,
-   "components": {
-    "results": 66.9,
-    "projection": 32.6,
-    "resultsWeight": 0.8,
-    "projectionWeight": 0.2
-   },
-   "name": "Papas McButt Nuggets",
-   "abbrev": "PAPA",
-   "owner": "Jordan P.",
-   "ownerId": "{4CBC676A-4DDF-4494-AF37-6AD651546796}",
-   "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/21baa9f0-a7d5-11f1-bc05-dd37ff031f6c",
-   "division": "Gold",
-   "record": {
-    "wins": 8,
-    "losses": 5,
-    "ties": 0
-   },
-   "pf": 1396.6,
-   "pa": 1303.6,
-   "avg": 107.4,
-   "last3": 104.6,
-   "stdDev": 24,
-   "allPlay": {
-    "w": 73,
-    "l": 70
-   },
-   "allPlayPct": 51,
-   "expectedWins": 6.6,
-   "luck": 1.4,
-   "espnProjectedRank": 4,
-   "draftDayProjectedRank": 3,
-   "rosStrength": 1.8,
-   "projTotal": 1398.4,
-   "benchLeftTotal": 239.4,
-   "lineupEfficiency": 85.3,
-   "transactions": {
-    "acquisitions": 29,
-    "drops": 30,
-    "trades": 1,
-    "lineupMoves": 59,
-    "faabSpent": 79
-   },
-   "remaining": {
-    "games": 1,
-    "avgOppStrength": 35.3,
-    "opponents": [
-     "Hess"
-    ],
-    "rank": 4
-   },
-   "divisionFoes": {
-    "games": 1,
-    "avgStrength": 35.3
-   },
-   "games": [
-    {
-     "week": 1,
-     "pts": 108.9,
-     "proj": 110.1,
-     "opp": 4,
-     "oppPts": 92,
-     "won": true,
-     "tied": false,
-     "final": true,
-     "allPlayW": 5,
-     "allPlayL": 6,
-     "weekRank": 7
-    },
-    {
-     "week": 2,
-     "pts": 122.9,
-     "proj": 111.3,
-     "opp": 9,
-     "oppPts": 96.3,
-     "won": true,
-     "tied": false,
-     "final": true,
-     "allPlayW": 9,
-     "allPlayL": 2,
-     "weekRank": 3
-    },
-    {
-     "week": 3,
-     "pts": 121.7,
-     "proj": 113.7,
-     "opp": 10,
-     "oppPts": 88.1,
-     "won": true,
-     "tied": false,
-     "final": true,
-     "allPlayW": 9,
-     "allPlayL": 2,
-     "weekRank": 3
-    },
-    {
-     "week": 4,
-     "pts": 75.4,
-     "proj": 119.5,
-     "opp": 5,
-     "oppPts": 101.5,
-     "won": false,
-     "tied": false,
-     "final": true,
-     "allPlayW": 0,
-     "allPlayL": 11,
-     "weekRank": 12
-    },
-    {
-     "week": 5,
-     "pts": 105.9,
-     "proj": 111.7,
-     "opp": 13,
-     "oppPts": 101.5,
-     "won": true,
-     "tied": false,
-     "final": true,
-     "allPlayW": 5,
-     "allPlayL": 6,
-     "weekRank": 7
-    },
-    {
-     "week": 6,
-     "pts": 82.3,
-     "proj": 107.9,
-     "opp": 2,
-     "oppPts": 86.7,
-     "won": false,
-     "tied": false,
-     "final": true,
-     "allPlayW": 0,
-     "allPlayL": 11,
-     "weekRank": 12
-    },
-    {
-     "week": 7,
-     "pts": 108,
-     "proj": 102.7,
-     "opp": 1,
-     "oppPts": 83.7,
-     "won": true,
-     "tied": false,
-     "final": true,
-     "allPlayW": 7,
-     "allPlayL": 4,
-     "weekRank": 5
-    },
-    {
-     "week": 8,
-     "pts": 82.8,
-     "proj": 109.6,
-     "opp": 14,
-     "oppPts": 124.2,
-     "won": false,
-     "tied": false,
-     "final": true,
-     "allPlayW": 3,
-     "allPlayL": 8,
-     "weekRank": 9
-    },
-    {
-     "week": 9,
-     "pts": 116.9,
-     "proj": 113.2,
-     "opp": 13,
-     "oppPts": 121.9,
-     "won": false,
-     "tied": false,
-     "final": true,
-     "allPlayW": 8,
-     "allPlayL": 3,
-     "weekRank": 4
-    },
-    {
-     "week": 10,
-     "pts": 157.9,
-     "proj": 114,
-     "opp": 11,
-     "oppPts": 120.7,
-     "won": true,
-     "tied": false,
-     "final": true,
-     "allPlayW": 10,
-     "allPlayL": 1,
-     "weekRank": 2
-    },
-    {
-     "week": 11,
-     "pts": 81.3,
-     "proj": 108.4,
-     "opp": 4,
-     "oppPts": 111.4,
-     "won": false,
-     "tied": false,
-     "final": true,
-     "allPlayW": 1,
-     "allPlayL": 10,
-     "weekRank": 11
-    },
-    {
-     "week": 12,
-     "pts": 135.6,
-     "proj": 114.3,
-     "opp": 3,
-     "oppPts": 107.3,
-     "won": true,
-     "tied": false,
-     "final": true,
-     "allPlayW": 10,
-     "allPlayL": 1,
-     "weekRank": 2
-    },
-    {
-     "week": 13,
-     "pts": 97,
-     "proj": 107.6,
-     "opp": 12,
-     "oppPts": 68.3,
-     "won": true,
-     "tied": false,
-     "final": false,
-     "allPlayW": 6,
-     "allPlayL": 5,
-     "weekRank": 6
-    }
-   ],
-   "thisWeek": {
-    "actualLineup": 97,
-    "optimalLineup": 106.4,
-    "benchLeft": 9.4,
-    "starters": [
-     {
-      "name": "Jaxon Smith-Njigba",
-      "pos": "WR",
-      "slot": "WR",
-      "pts": 4.2,
-      "proj": 21,
-      "injury": "ACTIVE"
-     },
-     {
-      "name": "Stefon Diggs",
-      "pos": "WR",
-      "slot": "WR",
-      "pts": 4.5,
-      "proj": 10.5,
-      "injury": "ACTIVE"
-     },
-     {
-      "name": "Jordyn Tyson",
-      "pos": "WR",
-      "slot": "FLEX",
-      "pts": 4.8,
-      "proj": 6.5,
-      "injury": "ACTIVE"
-     },
-     {
-      "name": "Jordan Love",
-      "pos": "QB",
-      "slot": "QB",
-      "pts": 23.6,
-      "proj": 16.4,
-      "injury": "ACTIVE"
-     },
-     {
-      "name": "Cam Little",
-      "pos": "K",
-      "slot": "K",
-      "pts": 3,
-      "proj": 10.1,
-      "injury": "ACTIVE"
-     },
-     {
-      "name": "49ers D/ST",
-      "pos": "D/ST",
-      "slot": "D/ST",
-      "pts": 7,
-      "proj": 6.8,
-      "injury": "NORMAL"
-     },
-     {
-      "name": "Christian McCaffrey",
-      "pos": "RB",
-      "slot": "RB",
-      "pts": 22.3,
-      "proj": 18,
-      "injury": "ACTIVE"
-     },
-     {
-      "name": "Jordan Mason",
-      "pos": "RB",
-      "slot": "RB",
-      "pts": 11.5,
-      "proj": 10.4,
-      "injury": "ACTIVE"
-     },
-     {
-      "name": "AJ Barner",
-      "pos": "TE",
-      "slot": "TE",
-      "pts": 16.1,
-      "proj": 8,
-      "injury": "ACTIVE"
-     }
-    ],
-    "bench": [
-     {
-      "name": "Jonathan Taylor",
-      "pos": "RB",
-      "pts": 0,
-      "proj": 0,
-      "injury": "ACTIVE"
-     },
-     {
-      "name": "Garrett Wilson",
-      "pos": "WR",
-      "pts": 0,
-      "proj": 0,
-      "injury": "ACTIVE"
-     },
-     {
-      "name": "Tyler Warren",
-      "pos": "TE",
-      "pts": 0,
-      "proj": 0,
-      "injury": "ACTIVE"
-     },
-     {
-      "name": "C.J. Stroud",
-      "pos": "QB",
-      "pts": 11.7,
-      "proj": 15,
-      "injury": "ACTIVE"
-     },
-     {
-      "name": "Buccaneers D/ST",
-      "pos": "D/ST",
-      "pts": 11,
-      "proj": 7.1,
-      "injury": "NORMAL"
-     },
-     {
-      "name": "Dylan Sampson",
-      "pos": "RB",
-      "pts": 9.6,
-      "proj": 7.4,
-      "injury": "ACTIVE"
-     }
-    ],
-    "ir": [
-     {
-      "name": "Seth McGowan",
-      "pos": "RB",
-      "injury": "OUT"
-     },
-     {
-      "name": "TreVeyon Henderson",
-      "pos": "RB",
-      "injury": "INJURY_RESERVE"
-     }
-    ]
-   },
-   "keepers": [
-    {
-     "teamId": 6,
-     "playerId": 4430878,
-     "player": "Jaxon Smith-Njigba",
-     "pos": "WR",
-     "cost": 18,
-     "seasonPts": 251,
-     "stillOnTeam": true,
-     "onSomeoneElse": false,
-     "ptsPerDollar": 13.94
-    },
-    {
-     "teamId": 6,
-     "playerId": 4242335,
-     "player": "Jonathan Taylor",
-     "pos": "RB",
-     "cost": 48,
-     "seasonPts": 188,
-     "stillOnTeam": true,
-     "onSomeoneElse": false,
-     "ptsPerDollar": 3.92
-    }
-   ],
-   "draftGrade": {
-    "rank": 4,
-    "grade": "B+",
-    "owner": "Jordan",
-    "team": "Boot Juice'n Boogie",
-    "spent": "$197",
-    "value": "$241",
-    "surplus": "+$44",
-    "starters": "1,847 pts",
-    "best": "Jordyn Tyson $1",
-    "worst": "Jeremiyah Love $43",
-    "ownerKey": "Jordan P."
-   },
-   "nameHistory": [
-    {
-     "year": 2011,
-     "name": "Nard Dog"
-    },
-    {
-     "year": 2012,
-     "name": "The Nard Dog Rises"
-    },
-    {
-     "year": 2013,
-     "name": "Bad News (Milk and) Honeys"
-    },
-    {
-     "year": 2014,
-     "name": "Raise the Roofies!"
-    },
-    {
-     "year": 2015,
-     "name": "Papa Perks Platter del Plo"
-    },
-    {
-     "year": 2016,
-     "name": "MattDÄz Nutz"
-    },
-    {
-     "year": 2017,
-     "name": "Why dont you just call them?"
-    },
-    {
-     "year": 2018,
-     "name": "Ace and Garys Wild Ride"
-    },
-    {
-     "year": 2019,
-     "name": "Chillin with Mahomeez"
-    },
-    {
-     "year": 2020,
-     "name": "King Henrys Troubled Teens"
-    },
-    {
-     "year": 2021,
-     "name": "Papas Portland 8s"
-    },
-    {
-     "year": 2022,
-     "name": "Pleasure Party Table"
-    },
-    {
-     "year": 2023,
-     "name": "Kissy Time Ice Queens"
-    },
-    {
-     "year": 2024,
-     "name": "thank you for the blessings"
-    },
-    {
-     "year": 2025,
-     "name": "boot juice'n boogie"
-    }
-   ],
-   "commentary": "Hudson once said a Perkins update \"tastes way more like a McButt Nugget than a Dino Nugget,\" and the committee has now ranked the flavors: Dino first, McButt sixth. Papa won by 29 and dropped two spots, mostly because the win was a gift. He had the sixth-best score of the week and happened to draw the worst one. Jaxon Smith-Njigba caught two passes on Monday night while Seattle ran for more than 200 yards, and for the second week in a row Papa started the wrong defense, this time benching the Buccaneers a week after they burned him. He still got 22 from Christian McCaffrey and a pair of goal-line touchdowns from AJ Barner, with Jonathan Taylor on a bye, and he's in the playoffs with Hess left on the schedule. Papa, out. Of the top five, anyway."
+   "commentary": "Brock Purdy came back from injury on Sunday, threw four touchdowns and scored 29, and Hearn watched every one of them from the wrong side of his own lineup. Caleb Williams was perfectly good in his place. Purdy was eight points better, and Denver Dave lost by four to Hess. Hess! It was Hearn himself who ruled on the commish's trade mess last month with \"Play it as it lies,\" so: it lies on the bench, right next to the Jaguars defense. A man who once named his team BUTT FIRST has now backed into the final week exactly that way, holding the best all-play record in the league and a 7-6 mark that guarantees nothing. He has pulled off a miracle on a Tuesday before. This one needs a Wednesday stat correction, and we hear the commish takes Venmo."
   },
   {
    "id": 11,
@@ -3009,7 +3009,7 @@
      "oppPts": 80.3,
      "won": true,
      "tied": false,
-     "final": false,
+     "final": true,
      "allPlayW": 9,
      "allPlayL": 2,
      "weekRank": 3
@@ -3457,7 +3457,7 @@
      "oppPts": 91.6,
      "won": true,
      "tied": false,
-     "final": false,
+     "final": true,
      "allPlayW": 10,
      "allPlayL": 1,
      "weekRank": 2
@@ -3589,7 +3589,7 @@
      {
       "name": "Brock Bowers",
       "pos": "TE",
-      "injury": "OUT"
+      "injury": "QUESTIONABLE"
      },
      {
       "name": "Tank Bigsby",
@@ -3744,7 +3744,7 @@
     "acquisitions": 31,
     "drops": 30,
     "trades": 0,
-    "lineupMoves": 66,
+    "lineupMoves": 68,
     "faabSpent": 83
    },
    "remaining": {
@@ -3924,7 +3924,7 @@
      "oppPts": 80.2,
      "won": true,
      "tied": false,
-     "final": false,
+     "final": true,
      "allPlayW": 7,
      "allPlayL": 4,
      "weekRank": 5
@@ -4386,7 +4386,7 @@
      "oppPts": 105.9,
      "won": false,
      "tied": false,
-     "final": false,
+     "final": true,
      "allPlayW": 4,
      "allPlayL": 7,
      "weekRank": 8
@@ -4636,7 +4636,7 @@
    "movement": 1,
    "power": 41,
    "components": {
-    "results": 44.5,
+    "results": 44.4,
     "projection": 27.2,
     "resultsWeight": 0.8,
     "projectionWeight": 0.2
@@ -4652,11 +4652,11 @@
     "losses": 9,
     "ties": 0
    },
-   "pf": 1150.3,
+   "pf": 1148.3,
    "pa": 1443.7,
-   "avg": 88.5,
-   "last3": 96.9,
-   "stdDev": 20.9,
+   "avg": 88.3,
+   "last3": 96.2,
+   "stdDev": 20.8,
    "allPlay": {
     "w": 45,
     "l": 98
@@ -4667,7 +4667,7 @@
    "espnProjectedRank": 11,
    "draftDayProjectedRank": 6,
    "rosStrength": 12.2,
-   "projTotal": 1162.5,
+   "projTotal": 1160.5,
    "benchLeftTotal": 201.4,
    "lineupEfficiency": 85.2,
    "transactions": {
@@ -4848,21 +4848,21 @@
     },
     {
      "week": 13,
-     "pts": 101.6,
+     "pts": 99.6,
      "proj": 85.8,
      "opp": 9,
      "oppPts": 95.2,
      "won": true,
      "tied": false,
-     "final": false,
+     "final": true,
      "allPlayW": 8,
      "allPlayL": 3,
      "weekRank": 4
     }
    ],
    "thisWeek": {
-    "actualLineup": 101.6,
-    "optimalLineup": 116.7,
+    "actualLineup": 99.6,
+    "optimalLineup": 114.7,
     "benchLeft": 15.1,
     "starters": [
      {
@@ -4917,7 +4917,7 @@
       "name": "Cardinals D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "pts": 8,
+      "pts": 6,
       "proj": 6.4,
       "injury": "NORMAL"
      },
@@ -5071,7 +5071,7 @@
      "name": "Dr. Hannah Milligan"
     }
    ],
-   "commentary": "Hearn once set the over/under on a Hess lineup at 23. On Sunday Jer cleared it by 78 and beat the man who set the line. Carnell Tate did the heavy lifting with 187 yards, a touchdown and the biggest first half by a rookie receiver in decades, and Hess, against every precedent, had him in the lineup. Emanuel Wilson, claimed on Sunday, scored 10.7 in a game decided by 6.4, and Cameron Dicker kicked in 15. It was still a Hess production, so: a week after Jalen Coker scored 25 on his bench while Josh Downs flopped in the lineup, he swapped them, and Downs scored 12.6 on the bench while Coker gave him 1.5. The quarterback throwing to Tate all afternoon was Cam Ward, whom Jer cut two weeks ago. He's 4-9 and headed for the Toilet Bowl, where he will be the most dangerous man in the building."
+   "commentary": "Hearn once set the over/under on a Hess lineup at 23. On Sunday Jer cleared it by 76 and beat the man who set the line. Carnell Tate did the heavy lifting with 187 yards, a touchdown and the biggest first half by a rookie receiver in decades, and Hess, against every precedent, had him in the lineup. Emanuel Wilson, claimed on Sunday, scored 10.7 in a game decided by 4.4, and Cameron Dicker kicked in 15. It was still a Hess production, so: a week after Jalen Coker scored 25 on his bench while Josh Downs flopped in the lineup, he swapped them, and Downs scored 12.6 on the bench while Coker gave him 1.5. The quarterback throwing to Tate all afternoon was Cam Ward, whom Jer cut two weeks ago. He's 4-9 and headed for the Toilet Bowl, where he will be the most dangerous man in the building."
   },
   {
    "id": 3,
@@ -5298,7 +5298,7 @@
      "oppPts": 124.3,
      "won": false,
      "tied": false,
-     "final": false,
+     "final": true,
      "allPlayW": 3,
      "allPlayL": 8,
      "weekRank": 9
@@ -5436,7 +5436,7 @@
      {
       "name": "Cam Skattebo",
       "pos": "RB",
-      "injury": "OUT"
+      "injury": "QUESTIONABLE"
      }
     ]
    },
@@ -10130,15 +10130,6 @@
     "status": "INJURY_RESERVE",
     "proj": 0,
     "knownBeforeKickoff": true
-   },
-   {
-    "week": 12,
-    "teamId": 4,
-    "player": "Brock Bowers",
-    "pos": "TE",
-    "status": "OUT",
-    "proj": 0,
-    "knownBeforeKickoff": true
    }
   ],
   "defenses": [
@@ -11630,7 +11621,7 @@
     "pts": 7,
     "projRank": 6,
     "of": 12,
-    "ptsRank": 7
+    "ptsRank": 6
    },
    {
     "week": 13,
@@ -11647,10 +11638,10 @@
     "teamId": 10,
     "defense": "Cardinals D/ST",
     "proj": 6.4,
-    "pts": 8,
+    "pts": 6,
     "projRank": 7,
     "of": 12,
-    "ptsRank": 6
+    "ptsRank": 7
    },
    {
     "week": 13,
@@ -14125,7 +14116,7 @@
     "player": "Tee Higgins",
     "pos": "WR",
     "slot": "BN",
-    "status": "OUT",
+    "status": "QUESTIONABLE",
     "weekPts": 0,
     "seasonProj": 57.9
    },
@@ -14152,7 +14143,7 @@
     "player": "Cam Skattebo",
     "pos": "RB",
     "slot": "IR",
-    "status": "OUT",
+    "status": "QUESTIONABLE",
     "weekPts": 0,
     "seasonProj": 50.5
    },
@@ -14161,7 +14152,7 @@
     "player": "Brock Bowers",
     "pos": "TE",
     "slot": "IR",
-    "status": "OUT",
+    "status": "QUESTIONABLE",
     "weekPts": 0,
     "seasonProj": 61.7
    },
@@ -14197,7 +14188,7 @@
     "player": "Seth McGowan",
     "pos": "RB",
     "slot": "IR",
-    "status": "OUT",
+    "status": "QUESTIONABLE",
     "weekPts": 0,
     "seasonProj": 11.1
    },
@@ -14242,7 +14233,7 @@
     "player": "Deebo Samuel Sr.",
     "pos": "WR",
     "slot": "BN",
-    "status": "OUT",
+    "status": "QUESTIONABLE",
     "weekPts": 0,
     "seasonProj": 56.1
    },
@@ -14296,7 +14287,7 @@
     "player": "Bhayshul Tuten",
     "pos": "RB",
     "slot": "BN",
-    "status": "OUT",
+    "status": "QUESTIONABLE",
     "weekPts": 0,
     "seasonProj": 72.4
    },
@@ -14314,7 +14305,7 @@
     "player": "Parker Washington",
     "pos": "WR",
     "slot": "BN",
-    "status": "OUT",
+    "status": "QUESTIONABLE",
     "weekPts": 0,
     "seasonProj": 67.3
    },
@@ -14368,1009 +14359,12 @@
     "player": "Dallas Goedert",
     "pos": "TE",
     "slot": "BN",
-    "status": "OUT",
+    "status": "QUESTIONABLE",
     "weekPts": 0,
     "seasonProj": 28.2
    }
   ],
-  "pickups": [
-   {
-    "teamId": 1,
-    "player": "Tyler Bass",
-    "pos": "K",
-    "type": "ADD",
-    "date": "2026-10-28",
-    "acquiredWeek": 8,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 7,
-    "ptsSince": 72
-   },
-   {
-    "teamId": 1,
-    "player": "Packers D/ST",
-    "pos": "D/ST",
-    "type": "ADD",
-    "date": "2026-11-04",
-    "acquiredWeek": 9,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 10,
-    "ptsSince": 27
-   },
-   {
-    "teamId": 1,
-    "player": "Konata Mumpfield",
-    "pos": "WR",
-    "type": "ADD",
-    "date": "2026-11-25",
-    "acquiredWeek": 12,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 4.8,
-    "ptsSince": 13.7
-   },
-   {
-    "teamId": 1,
-    "player": "Keenan Allen",
-    "pos": "WR",
-    "type": "ADD",
-    "date": "2026-10-10",
-    "acquiredWeek": 5,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 19.4,
-    "ptsSince": 74.2
-   },
-   {
-    "teamId": 1,
-    "player": "Bears D/ST",
-    "pos": "D/ST",
-    "type": "ADD",
-    "date": "2026-10-21",
-    "acquiredWeek": 7,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 15,
-    "ptsSince": 52
-   },
-   {
-    "teamId": 1,
-    "player": "Tank Dell",
-    "pos": "WR",
-    "type": "ADD",
-    "date": "2026-11-11",
-    "acquiredWeek": 10,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 4.5,
-    "ptsSince": 20.7
-   },
-   {
-    "teamId": 1,
-    "player": "Ameer Abdullah",
-    "pos": "RB",
-    "type": "ADD",
-    "date": "2026-12-02",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": false,
-    "weekPts": 7.9,
-    "ptsSince": 7.9
-   },
-   {
-    "teamId": 1,
-    "player": "Devin Singletary",
-    "pos": "RB",
-    "type": "ADD",
-    "date": "2026-12-04",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": false,
-    "weekPts": 10.2,
-    "ptsSince": 10.2
-   },
-   {
-    "teamId": 2,
-    "player": "Will Reichard",
-    "pos": "K",
-    "type": "ADD",
-    "date": "2026-10-21",
-    "acquiredWeek": 7,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 13,
-    "ptsSince": 57
-   },
-   {
-    "teamId": 2,
-    "player": "Chris Rodriguez Jr.",
-    "pos": "RB",
-    "type": "ADD",
-    "date": "2026-10-29",
-    "acquiredWeek": 8,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 2.7,
-    "ptsSince": 52.1
-   },
-   {
-    "teamId": 2,
-    "player": "Kirk Cousins",
-    "pos": "QB",
-    "type": "ADD",
-    "date": "2026-11-18",
-    "acquiredWeek": 11,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 21.6,
-    "ptsSince": 38.2
-   },
-   {
-    "teamId": 2,
-    "player": "Chargers D/ST",
-    "pos": "D/ST",
-    "type": "ADD",
-    "date": "2026-11-25",
-    "acquiredWeek": 12,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 4,
-    "ptsSince": 5
-   },
-   {
-    "teamId": 2,
-    "player": "Corey Kiner",
-    "pos": "RB",
-    "type": "ADD",
-    "date": "2026-11-11",
-    "acquiredWeek": 10,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 1.6,
-    "ptsSince": 6.9
-   },
-   {
-    "teamId": 2,
-    "player": "J.J. McCarthy",
-    "pos": "QB",
-    "type": "ADD",
-    "date": "2026-12-06",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": false,
-    "weekPts": 13.9,
-    "ptsSince": 13.9
-   },
-   {
-    "teamId": 3,
-    "player": "Ollie Gordon II",
-    "pos": "RB",
-    "type": "ADD",
-    "date": "2026-09-30",
-    "acquiredWeek": 4,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 4.6,
-    "ptsSince": 103
-   },
-   {
-    "teamId": 3,
-    "player": "Caleb Douglas",
-    "pos": "WR",
-    "type": "ADD",
-    "date": "2026-10-28",
-    "acquiredWeek": 8,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 9,
-    "ptsSince": 44.3
-   },
-   {
-    "teamId": 3,
-    "player": "Lions D/ST",
-    "pos": "D/ST",
-    "type": "ADD",
-    "date": "2026-11-04",
-    "acquiredWeek": 9,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 10,
-    "ptsSince": 39
-   },
-   {
-    "teamId": 3,
-    "player": "Chig Okonkwo",
-    "pos": "TE",
-    "type": "ADD",
-    "date": "2026-11-27",
-    "acquiredWeek": 12,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 2.2,
-    "ptsSince": 7
-   },
-   {
-    "teamId": 3,
-    "player": "Joe Milton III",
-    "pos": "QB",
-    "type": "ADD",
-    "date": "2026-12-02",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": true,
-    "weekPts": 9.8,
-    "ptsSince": 9.8
-   },
-   {
-    "teamId": 3,
-    "player": "Ka'imi Fairbairn",
-    "pos": "K",
-    "type": "ADD",
-    "date": "2026-12-02",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": true,
-    "weekPts": 4,
-    "ptsSince": 4
-   },
-   {
-    "teamId": 3,
-    "player": "Emmett Johnson",
-    "pos": "RB",
-    "type": "ADD",
-    "date": "2026-09-16",
-    "acquiredWeek": 2,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 4.5,
-    "ptsSince": 122.5
-   },
-   {
-    "teamId": 3,
-    "player": "Bryce Young",
-    "pos": "QB",
-    "type": "ADD",
-    "date": "2026-09-20",
-    "acquiredWeek": 2,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 20.2,
-    "ptsSince": 178.6
-   },
-   {
-    "teamId": 3,
-    "player": "Denzel Boston",
-    "pos": "WR",
-    "type": "TRADE",
-    "date": "2026-10-15",
-    "acquiredWeek": 6,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 2.4,
-    "ptsSince": 30.2
-   },
-   {
-    "teamId": 3,
-    "player": "Jerry Jeudy",
-    "pos": "WR",
-    "type": "ADD",
-    "date": "2026-12-04",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": false,
-    "weekPts": 8.2,
-    "ptsSince": 8.2
-   },
-   {
-    "teamId": 4,
-    "player": "Kyle Pitts Sr.",
-    "pos": "TE",
-    "type": "ADD",
-    "date": "2026-11-26",
-    "acquiredWeek": 12,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 5.9,
-    "ptsSince": 9.3
-   },
-   {
-    "teamId": 4,
-    "player": "Commanders D/ST",
-    "pos": "D/ST",
-    "type": "ADD",
-    "date": "2026-12-04",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": true,
-    "weekPts": 0,
-    "ptsSince": 0
-   },
-   {
-    "teamId": 4,
-    "player": "Chase McLaughlin",
-    "pos": "K",
-    "type": "ADD",
-    "date": "2026-12-06",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": true,
-    "weekPts": 10,
-    "ptsSince": 10
-   },
-   {
-    "teamId": 4,
-    "player": "Brian Thomas Jr.",
-    "pos": "WR",
-    "type": "ADD",
-    "date": "2026-10-25",
-    "acquiredWeek": 7,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 0,
-    "ptsSince": 21.6
-   },
-   {
-    "teamId": 4,
-    "player": "Jason Sanders",
-    "pos": "K",
-    "type": "ADD",
-    "date": "2026-11-11",
-    "acquiredWeek": 10,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 0,
-    "ptsSince": 37
-   },
-   {
-    "teamId": 5,
-    "player": "Bengals D/ST",
-    "pos": "D/ST",
-    "type": "ADD",
-    "date": "2026-11-18",
-    "acquiredWeek": 11,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 3,
-    "ptsSince": 10
-   },
-   {
-    "teamId": 5,
-    "player": "Cairo Santos",
-    "pos": "K",
-    "type": "ADD",
-    "date": "2026-11-22",
-    "acquiredWeek": 11,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 9,
-    "ptsSince": 25
-   },
-   {
-    "teamId": 5,
-    "player": "Chiefs D/ST",
-    "pos": "D/ST",
-    "type": "ADD",
-    "date": "2026-10-01",
-    "acquiredWeek": 4,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 8,
-    "ptsSince": 64
-   },
-   {
-    "teamId": 5,
-    "player": "Makai Lemon",
-    "pos": "WR",
-    "type": "ADD",
-    "date": "2026-10-29",
-    "acquiredWeek": 8,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 3.6,
-    "ptsSince": 35.8
-   },
-   {
-    "teamId": 5,
-    "player": "Mike Gesicki",
-    "pos": "TE",
-    "type": "ADD",
-    "date": "2026-11-25",
-    "acquiredWeek": 12,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 1.7,
-    "ptsSince": 3.3
-   },
-   {
-    "teamId": 6,
-    "player": "Jordan Love",
-    "pos": "QB",
-    "type": "ADD",
-    "date": "2026-10-09",
-    "acquiredWeek": 5,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 23.6,
-    "ptsSince": 162.6
-   },
-   {
-    "teamId": 6,
-    "player": "Cam Little",
-    "pos": "K",
-    "type": "ADD",
-    "date": "2026-10-28",
-    "acquiredWeek": 8,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 3,
-    "ptsSince": 73
-   },
-   {
-    "teamId": 6,
-    "player": "49ers D/ST",
-    "pos": "D/ST",
-    "type": "ADD",
-    "date": "2026-10-28",
-    "acquiredWeek": 8,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 7,
-    "ptsSince": 55
-   },
-   {
-    "teamId": 6,
-    "player": "Christian McCaffrey",
-    "pos": "RB",
-    "type": "TRADE",
-    "date": "2026-11-10",
-    "acquiredWeek": 10,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 22.3,
-    "ptsSince": 96.4
-   },
-   {
-    "teamId": 6,
-    "player": "Jordan Mason",
-    "pos": "RB",
-    "type": "ADD",
-    "date": "2026-11-29",
-    "acquiredWeek": 12,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 11.5,
-    "ptsSince": 24.5
-   },
-   {
-    "teamId": 6,
-    "player": "AJ Barner",
-    "pos": "TE",
-    "type": "ADD",
-    "date": "2026-11-29",
-    "acquiredWeek": 12,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 16.1,
-    "ptsSince": 19.7
-   },
-   {
-    "teamId": 6,
-    "player": "C.J. Stroud",
-    "pos": "QB",
-    "type": "ADD",
-    "date": "2026-11-11",
-    "acquiredWeek": 10,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 11.7,
-    "ptsSince": 76.9
-   },
-   {
-    "teamId": 6,
-    "player": "Buccaneers D/ST",
-    "pos": "D/ST",
-    "type": "ADD",
-    "date": "2026-11-11",
-    "acquiredWeek": 10,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 11,
-    "ptsSince": 6
-   },
-   {
-    "teamId": 6,
-    "player": "Dylan Sampson",
-    "pos": "RB",
-    "type": "ADD",
-    "date": "2026-11-26",
-    "acquiredWeek": 12,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 9.6,
-    "ptsSince": 14.2
-   },
-   {
-    "teamId": 9,
-    "player": "Evan McPherson",
-    "pos": "K",
-    "type": "ADD",
-    "date": "2026-10-30",
-    "acquiredWeek": 8,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 4,
-    "ptsSince": 48
-   },
-   {
-    "teamId": 9,
-    "player": "Bills D/ST",
-    "pos": "D/ST",
-    "type": "ADD",
-    "date": "2026-12-02",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": true,
-    "weekPts": 5,
-    "ptsSince": 5
-   },
-   {
-    "teamId": 9,
-    "player": "Treylon Burks",
-    "pos": "WR",
-    "type": "ADD",
-    "date": "2026-12-02",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": true,
-    "weekPts": 8.6,
-    "ptsSince": 8.6
-   },
-   {
-    "teamId": 9,
-    "player": "Jaguars D/ST",
-    "pos": "D/ST",
-    "type": "ADD",
-    "date": "2026-10-28",
-    "acquiredWeek": 8,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 1,
-    "ptsSince": 44
-   },
-   {
-    "teamId": 9,
-    "player": "Justice Hill",
-    "pos": "RB",
-    "type": "ADD",
-    "date": "2026-11-11",
-    "acquiredWeek": 10,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 0,
-    "ptsSince": 35.4
-   },
-   {
-    "teamId": 9,
-    "player": "Ryan Flournoy",
-    "pos": "WR",
-    "type": "ADD",
-    "date": "2026-11-18",
-    "acquiredWeek": 11,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 5.3,
-    "ptsSince": 6.9
-   },
-   {
-    "teamId": 10,
-    "player": "KC Concepcion",
-    "pos": "WR",
-    "type": "ADD",
-    "date": "2026-10-07",
-    "acquiredWeek": 5,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 15.9,
-    "ptsSince": 83
-   },
-   {
-    "teamId": 10,
-    "player": "Rhamondre Stevenson",
-    "pos": "RB",
-    "type": "TRADE",
-    "date": "2026-11-10",
-    "acquiredWeek": 10,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 13.6,
-    "ptsSince": 54.6
-   },
-   {
-    "teamId": 10,
-    "player": "Carnell Tate",
-    "pos": "WR",
-    "type": "TRADE",
-    "date": "2026-11-10",
-    "acquiredWeek": 10,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 27.7,
-    "ptsSince": 58.6
-   },
-   {
-    "teamId": 10,
-    "player": "Cameron Dicker",
-    "pos": "K",
-    "type": "ADD",
-    "date": "2026-11-19",
-    "acquiredWeek": 11,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 15,
-    "ptsSince": 27
-   },
-   {
-    "teamId": 10,
-    "player": "Sam Darnold",
-    "pos": "QB",
-    "type": "ADD",
-    "date": "2026-12-02",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": true,
-    "weekPts": 6.2,
-    "ptsSince": 6.2
-   },
-   {
-    "teamId": 10,
-    "player": "Cardinals D/ST",
-    "pos": "D/ST",
-    "type": "ADD",
-    "date": "2026-12-02",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": true,
-    "weekPts": 8,
-    "ptsSince": 8
-   },
-   {
-    "teamId": 10,
-    "player": "Greg Dulcich",
-    "pos": "TE",
-    "type": "ADD",
-    "date": "2026-12-02",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": true,
-    "weekPts": 3,
-    "ptsSince": 3
-   },
-   {
-    "teamId": 10,
-    "player": "Emanuel Wilson",
-    "pos": "RB",
-    "type": "ADD",
-    "date": "2026-12-06",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": true,
-    "weekPts": 10.7,
-    "ptsSince": 10.7
-   },
-   {
-    "teamId": 10,
-    "player": "Jeremiyah Love",
-    "pos": "RB",
-    "type": "TRADE",
-    "date": "2026-11-10",
-    "acquiredWeek": 10,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 0,
-    "ptsSince": 0
-   },
-   {
-    "teamId": 10,
-    "player": "Josh Downs",
-    "pos": "WR",
-    "type": "ADD",
-    "date": "2026-11-12",
-    "acquiredWeek": 10,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 12.6,
-    "ptsSince": 35.6
-   },
-   {
-    "teamId": 10,
-    "player": "Jets D/ST",
-    "pos": "D/ST",
-    "type": "ADD",
-    "date": "2026-11-19",
-    "acquiredWeek": 11,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 0,
-    "ptsSince": 22
-   },
-   {
-    "teamId": 11,
-    "player": "Tyler Allgeier",
-    "pos": "RB",
-    "type": "ADD",
-    "date": "2026-12-02",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": true,
-    "weekPts": 21.3,
-    "ptsSince": 21.3
-   },
-   {
-    "teamId": 11,
-    "player": "Dominic Zvada",
-    "pos": "K",
-    "type": "ADD",
-    "date": "2026-12-06",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": true,
-    "weekPts": 5,
-    "ptsSince": 5
-   },
-   {
-    "teamId": 11,
-    "player": "RJ Harvey",
-    "pos": "RB",
-    "type": "ADD",
-    "date": "2026-11-04",
-    "acquiredWeek": 9,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 15.1,
-    "ptsSince": 15.1
-   },
-   {
-    "teamId": 11,
-    "player": "Keaton Mitchell",
-    "pos": "RB",
-    "type": "ADD",
-    "date": "2026-12-06",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": false,
-    "weekPts": 1.3,
-    "ptsSince": 1.3
-   },
-   {
-    "teamId": 12,
-    "player": "Isaiah Likely",
-    "pos": "TE",
-    "type": "ADD",
-    "date": "2026-10-02",
-    "acquiredWeek": 4,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 15.2,
-    "ptsSince": 119.8
-   },
-   {
-    "teamId": 12,
-    "player": "Eagles D/ST",
-    "pos": "D/ST",
-    "type": "ADD",
-    "date": "2026-12-02",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": true,
-    "weekPts": 8,
-    "ptsSince": 8
-   },
-   {
-    "teamId": 12,
-    "player": "Malachi Fields",
-    "pos": "WR",
-    "type": "ADD",
-    "date": "2026-12-02",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": true,
-    "weekPts": 3.4,
-    "ptsSince": 3.4
-   },
-   {
-    "teamId": 12,
-    "player": "Austin Ekeler",
-    "pos": "RB",
-    "type": "ADD",
-    "date": "2026-12-02",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": true,
-    "weekPts": 4.2,
-    "ptsSince": 4.2
-   },
-   {
-    "teamId": 12,
-    "player": "Bhayshul Tuten",
-    "pos": "RB",
-    "type": "TRADE",
-    "date": "2026-10-15",
-    "acquiredWeek": 6,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 0,
-    "ptsSince": 86.1
-   },
-   {
-    "teamId": 12,
-    "player": "Steelers D/ST",
-    "pos": "D/ST",
-    "type": "TRADE",
-    "date": "2026-10-15",
-    "acquiredWeek": 6,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 8,
-    "ptsSince": 70
-   },
-   {
-    "teamId": 12,
-    "player": "Adonai Mitchell",
-    "pos": "WR",
-    "type": "ADD",
-    "date": "2026-11-04",
-    "acquiredWeek": 9,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 0,
-    "ptsSince": 25.4
-   },
-   {
-    "teamId": 13,
-    "player": "T.J. Hockenson",
-    "pos": "TE",
-    "type": "ADD",
-    "date": "2026-10-07",
-    "acquiredWeek": 5,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 8.8,
-    "ptsSince": 64.9
-   },
-   {
-    "teamId": 13,
-    "player": "Jake Bates",
-    "pos": "K",
-    "type": "ADD",
-    "date": "2026-11-04",
-    "acquiredWeek": 9,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 8,
-    "ptsSince": 47
-   },
-   {
-    "teamId": 13,
-    "player": "Samaje Perine",
-    "pos": "RB",
-    "type": "ADD",
-    "date": "2026-11-26",
-    "acquiredWeek": 12,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 5.7,
-    "ptsSince": 12.1
-   },
-   {
-    "teamId": 13,
-    "player": "Josh Cameron",
-    "pos": "WR",
-    "type": "ADD",
-    "date": "2026-11-27",
-    "acquiredWeek": 12,
-    "thisWeek": false,
-    "startedThisWeek": true,
-    "weekPts": 2.5,
-    "ptsSince": 10.8
-   },
-   {
-    "teamId": 13,
-    "player": "Cam Ward",
-    "pos": "QB",
-    "type": "ADD",
-    "date": "2026-12-02",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": true,
-    "weekPts": 26.1,
-    "ptsSince": 26.1
-   },
-   {
-    "teamId": 13,
-    "player": "Fernando Mendoza",
-    "pos": "QB",
-    "type": "ADD",
-    "date": "2026-11-08",
-    "acquiredWeek": 9,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 0,
-    "ptsSince": 48.4
-   },
-   {
-    "teamId": 13,
-    "player": "Cyrus Allen",
-    "pos": "WR",
-    "type": "ADD",
-    "date": "2026-11-20",
-    "acquiredWeek": 11,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 2.5,
-    "ptsSince": 10
-   },
-   {
-    "teamId": 13,
-    "player": "Simi Fehoko",
-    "pos": "WR",
-    "type": "ADD",
-    "date": "2026-12-04",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": false,
-    "weekPts": 1.1,
-    "ptsSince": 1.1
-   },
-   {
-    "teamId": 13,
-    "player": "Audric Estime",
-    "pos": "RB",
-    "type": "ADD",
-    "date": "2026-12-04",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": false,
-    "weekPts": 10.6,
-    "ptsSince": 10.6
-   },
-   {
-    "teamId": 14,
-    "player": "Drew Stevens",
-    "pos": "K",
-    "type": "ADD",
-    "date": "2026-12-03",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": true,
-    "weekPts": 10,
-    "ptsSince": 10
-   },
-   {
-    "teamId": 14,
-    "player": "Keon Coleman",
-    "pos": "WR",
-    "type": "ADD",
-    "date": "2026-10-07",
-    "acquiredWeek": 5,
-    "thisWeek": false,
-    "startedThisWeek": false,
-    "weekPts": 0,
-    "ptsSince": 29.5
-   },
-   {
-    "teamId": 14,
-    "player": "Sean Tucker",
-    "pos": "RB",
-    "type": "ADD",
-    "date": "2026-12-03",
-    "acquiredWeek": 13,
-    "thisWeek": true,
-    "startedThisWeek": false,
-    "weekPts": 0,
-    "ptsSince": 0
-   }
-  ],
+  "pickups": [],
   "drops": [
    {
     "teamId": 1,
@@ -15901,7 +14895,7 @@
      },
      "WR": {
       "required": 2,
-      "available": 3,
+      "available": 4,
       "players": [
        {
         "name": "Malik Nabers",
@@ -15923,9 +14917,9 @@
        },
        {
         "name": "Tee Higgins",
-        "status": "OUT",
+        "status": "QUESTIONABLE",
         "onIR": false,
-        "available": false,
+        "available": true,
         "rosPerGame": 0,
         "weekPts": 0,
         "seasonPts": 156.2
@@ -15996,7 +14990,7 @@
      },
      {
       "pos": "WR",
-      "backup": "Mike Evans",
+      "backup": "Tee Higgins",
       "backupRosPerGame": 0
      },
      {
@@ -16012,13 +15006,6 @@
       "player": "Drake Maye",
       "status": "OUT",
       "backup": "J.J. McCarthy",
-      "backupRosPerGame": 0
-     },
-     {
-      "pos": "WR",
-      "player": "Tee Higgins",
-      "status": "OUT",
-      "backup": "Mike Evans",
       "backupRosPerGame": 0
      }
     ]
@@ -16110,7 +15097,7 @@
        },
        {
         "name": "Cam Skattebo",
-        "status": "OUT",
+        "status": "QUESTIONABLE",
         "onIR": true,
         "available": false,
         "rosPerGame": 0,
@@ -16246,7 +15233,7 @@
      {
       "pos": "RB",
       "player": "Cam Skattebo",
-      "status": "OUT",
+      "status": "QUESTIONABLE",
       "backup": "Ollie Gordon II",
       "backupRosPerGame": 0
      }
@@ -16387,7 +15374,7 @@
        },
        {
         "name": "Brock Bowers",
-        "status": "OUT",
+        "status": "QUESTIONABLE",
         "onIR": true,
         "available": false,
         "rosPerGame": 0,
@@ -16475,7 +15462,7 @@
      {
       "pos": "TE",
       "player": "Brock Bowers",
-      "status": "OUT",
+      "status": "QUESTIONABLE",
       "backup": "Kyle Pitts Sr. (no bench depth)",
       "backupRosPerGame": null
      }
@@ -16779,7 +15766,7 @@
        },
        {
         "name": "Seth McGowan",
-        "status": "OUT",
+        "status": "QUESTIONABLE",
         "onIR": true,
         "available": false,
         "rosPerGame": 0,
@@ -16926,7 +15913,7 @@
      {
       "pos": "RB",
       "player": "Seth McGowan",
-      "status": "OUT",
+      "status": "QUESTIONABLE",
       "backup": "Jonathan Taylor",
       "backupRosPerGame": 0
      },
@@ -17010,7 +15997,7 @@
      },
      "WR": {
       "required": 2,
-      "available": 4,
+      "available": 5,
       "players": [
        {
         "name": "Emeka Egbuka",
@@ -17041,9 +16028,9 @@
        },
        {
         "name": "Deebo Samuel Sr.",
-        "status": "OUT",
+        "status": "QUESTIONABLE",
         "onIR": false,
-        "available": false,
+        "available": true,
         "rosPerGame": 0,
         "weekPts": 0,
         "seasonPts": 96.9
@@ -17152,13 +16139,6 @@
     ],
     "surplus": [],
     "injuredWithBackup": [
-     {
-      "pos": "WR",
-      "player": "Deebo Samuel Sr.",
-      "status": "OUT",
-      "backup": "Treylon Burks",
-      "backupRosPerGame": 0
-     },
      {
       "pos": "WR",
       "player": "Alec Pierce",
@@ -17344,8 +16324,8 @@
         "onIR": false,
         "available": true,
         "rosPerGame": 0,
-        "weekPts": 8,
-        "seasonPts": 41
+        "weekPts": 6,
+        "seasonPts": 39
        },
        {
         "name": "Rams D/ST",
@@ -17636,7 +16616,7 @@
      },
      "RB": {
       "required": 2,
-      "available": 3,
+      "available": 4,
       "players": [
        {
         "name": "Javonte Williams",
@@ -17667,9 +16647,9 @@
        },
        {
         "name": "Bhayshul Tuten",
-        "status": "OUT",
+        "status": "QUESTIONABLE",
         "onIR": false,
-        "available": false,
+        "available": true,
         "rosPerGame": 0,
         "weekPts": 0,
         "seasonPts": 145.3
@@ -17812,13 +16792,6 @@
     "surplus": [],
     "injuredWithBackup": [
      {
-      "pos": "RB",
-      "player": "Bhayshul Tuten",
-      "status": "OUT",
-      "backup": "Derrick Henry",
-      "backupRosPerGame": 0
-     },
-     {
       "pos": "TE",
       "player": "Colston Loveland",
       "status": "OUT",
@@ -17898,7 +16871,7 @@
      },
      "WR": {
       "required": 2,
-      "available": 5,
+      "available": 6,
       "players": [
        {
         "name": "Luther Burden III",
@@ -17920,9 +16893,9 @@
        },
        {
         "name": "Parker Washington",
-        "status": "OUT",
+        "status": "QUESTIONABLE",
         "onIR": false,
-        "available": false,
+        "available": true,
         "rosPerGame": 0,
         "weekPts": 0,
         "seasonPts": 134.1
@@ -18029,7 +17002,7 @@
      },
      {
       "pos": "WR",
-      "backup": "Jordan Addison",
+      "backup": "Parker Washington",
       "backupRosPerGame": 0
      },
      {
@@ -18042,16 +17015,9 @@
     "injuredWithBackup": [
      {
       "pos": "WR",
-      "player": "Parker Washington",
-      "status": "OUT",
-      "backup": "Jordan Addison",
-      "backupRosPerGame": 0
-     },
-     {
-      "pos": "WR",
       "player": "Michael Wilson",
       "status": "INJURY_RESERVE",
-      "backup": "Jordan Addison",
+      "backup": "Parker Washington",
       "backupRosPerGame": 0
      },
      {
@@ -18185,7 +17151,7 @@
      },
      "TE": {
       "required": 1,
-      "available": 1,
+      "available": 2,
       "players": [
        {
         "name": "Harold Fannin Jr.",
@@ -18198,9 +17164,9 @@
        },
        {
         "name": "Dallas Goedert",
-        "status": "OUT",
+        "status": "QUESTIONABLE",
         "onIR": false,
-        "available": false,
+        "available": true,
         "rosPerGame": 0,
         "weekPts": 0,
         "seasonPts": 64.2
@@ -18252,20 +17218,12 @@
      },
      {
       "pos": "TE",
-      "backup": null,
-      "backupRosPerGame": null
+      "backup": "Dallas Goedert",
+      "backupRosPerGame": 0
      }
     ],
     "surplus": [],
-    "injuredWithBackup": [
-     {
-      "pos": "TE",
-      "player": "Dallas Goedert",
-      "status": "OUT",
-      "backup": "Harold Fannin Jr. (no bench depth)",
-      "backupRosPerGame": null
-     }
-    ]
+    "injuredWithBackup": []
    }
   ],
   "tradeIdeas": []
@@ -18351,7 +17309,7 @@
   "toughestLoss": {
    "teamId": 9,
    "pts": 95.2,
-   "oppPts": 101.6,
+   "oppPts": 99.6,
    "weekRank": 7
   },
   "blowout": {
@@ -18361,25 +17319,43 @@
   },
   "closest": {
    "teamId": 10,
-   "margin": 6.4,
+   "margin": 4.4,
    "opp": 9
   }
  },
  "commentary": {
-  "intro": "Every committee had a rough weekend. The College Football Playoff committee left out Alabama and USC and handed Wake Forest a first-round bye; this one has a team with a losing all-play record at number two and moved Mark up three spots for losing by 24. Complaints may be filed with either. On the field, Week 13 belonged to Baker, who posted the high score for the second straight week, won his sixth in a row and locked up the best record in the league. Mike D. scored 68 and lost to everybody. Hearn benched Brock Purdy on the day Purdy threw four touchdowns and lost to Hess by six. Danny left Rome Odunze on his bench for 27 and won anyway, which keeps Los Desperados alive at 6-7. One week left. Baker, Mike D., Papa and Sam are in. Hearn, Mark, Huds and the commish are all 7-6 and fighting over three chairs, and Danny needs a win and a favor or two.",
+  "intro": "Every committee had a rough weekend. The College Football Playoff committee left out Alabama and USC and handed Wake Forest a first-round bye; this one has a team with a losing all-play record at number two and moved Mark up three spots for losing by 24. Complaints may be filed with either. On the field, Week 13 belonged to Baker, who posted the high score for the second straight week, won his sixth in a row and locked up the best record in the league. Mike D. scored 68 and lost to everybody. Hearn benched Brock Purdy on the day Purdy threw four touchdowns and lost to Hess by four. Danny left Rome Odunze on his bench for 27 and won anyway, which keeps Los Desperados alive at 6-7. One week left. Baker, Mike D., Papa and Sam are in. Hearn, Mark, Huds and the commish are all 7-6 and fighting over three chairs, and Danny needs a win and a favor or two.",
   "awards": {
-   "closest": "Hess over Hearn by 6.4, the closest game of the week and the toughest loss. Brock Purdy came back from injury, threw four touchdowns and scored 29.2 on Hearn's bench, 8.2 more than the quarterback he started. Hearn didn't get beat. He got fadunked, and he did it to himself.",
+   "closest": "Hess over Hearn by 4.4, the closest game of the week and the toughest loss. Brock Purdy came back from injury, threw four touchdowns and scored 29.2 on Hearn's bench, 8.2 more than the quarterback he started. Hearn didn't get beat. He got fadunked, and he did it to himself.",
    "benchBomb": "Rome Odunze scored 27.4 on Danny's bench while DJ Moore, his own teammate, gave Danny 5.5 in the lineup, a swing of 21.9. Last week the same two Bears produced a swing of 21.2 in the same direction. Danny won both games, which is the only reason this is funny.",
    "worstDefense": "Mike D. cut the Commanders defense after it scored 20. Huds claimed it on Friday, dropped it into an otherwise perfect lineup and got zero, the worst score of any defense that started. Washington lost its quarterback on the second play and its defense shortly after.",
    "bestDefense": "Baker, a Seahawks homer in good standing, started the Seahawks defense when it was projected eleventh of the twelve that started. Seattle beat Dallas 36-10 on Monday night and the defense scored 13, the best in the league. Sometimes the homer is right.",
    "lowScore": "The Cartel was projected for 107 and delivered 68.3, the lowest score of the week and Mike D.'s lowest of the season. Three of his starters were Cowboys playing in Seattle on Monday night. They combined for 13.9."
   },
-  "outro": "Week 14 is the last one that counts. The marquee is Mark against Hearn, two 7-6 teams from the same division: the winner is in, and the loser spends Monday night refreshing tiebreakers. Huds gets Sam and the commish gets Foy, and it's win-and-in for both. Tyson Fury and Anthony Joshua finally fight on Friday in Cardiff after years of talking about it; two days later the league stages its own overdue grudge match, one Brett needing a win and the other with nothing left to do but ruin it. Danny has to beat Baker, who has nothing to play for and hasn't lost since October, and then he needs somebody above him to slip. Mike D. gets Frum, and Papa gets Hess, who just ended one contender's weekend and would enjoy another.\n\nWaiver Desk: Bo Nix threw three touchdowns for the Donks on Sunday and is sitting on the wire, courtesy of Huds; Mark, Frum and Hess could all use him. Sam's receivers are Luther Burden and hope, with Parker Washington out and Michael Wilson on IR. Baker should find a real backup for Gibbs before the playoffs rather than during them. Move of the week: Hess claiming Emanuel Wilson on Sunday and getting 10.7 in a game he won by 6.4. Honorable mention to Danny for Tyler Allgeier and to Sam for Cam Ward, both claimed Wednesday, both started, both over 20. Anti-move of the week: Frum cutting Deshaun Watson for Joe Milton and then starting Milton over Bryce Young, a 10-point downgrade from his own bench.\n\nSwish Watch: the reigning champ is 7-6, ninth on this board, and one win from a title defense that would actually require defending. He got here by winning two straight, one with no defense in the lineup and one with 32 points on the bench. The Swish goes wherever the bracket sends her. Right now she's packing light.",
+  "outro": "Week 14 is the last one that counts. The marquee is Mark against Hearn, two 7-6 teams from the same division: the winner is in, and the loser spends Monday night refreshing tiebreakers. Huds gets Sam and the commish gets Foy, and it's win-and-in for both. Tyson Fury and Anthony Joshua finally fight on Friday in Cardiff after years of talking about it; two days later the league stages its own overdue grudge match, one Brett needing a win and the other with nothing left to do but ruin it. Danny has to beat Baker, who has nothing to play for and hasn't lost since October, and then he needs somebody above him to slip. Mike D. gets Frum, and Papa gets Hess, who just ended one contender's weekend and would enjoy another.\n\nWaiver Desk: Bo Nix threw three touchdowns for the Donks on Sunday and is sitting on the wire, courtesy of Huds; Mark, Frum and Hess could all use him. Sam's receivers are Luther Burden and hope, with Parker Washington out and Michael Wilson on IR. Baker should find a real backup for Gibbs before the playoffs rather than during them. Move of the week: Hess claiming Emanuel Wilson on Sunday and getting 10.7 in a game he won by 4.4. Honorable mention to Danny for Tyler Allgeier and to Sam for Cam Ward, both claimed Wednesday, both started, both over 20. Anti-move of the week: Frum cutting Deshaun Watson for Joe Milton and then starting Milton over Bryce Young, a 10-point downgrade from his own bench.\n\nSwish Watch: the reigning champ is 7-6, ninth on this board, and one win from a title defense that would actually require defending. He got here by winning two straight, one with no defense in the lineup and one with 32 points on the bench. The Swish goes wherever the bracket sends her. Right now she's packing light.",
   "author": "Claude",
   "featured": [
    "closest",
    "benchBomb",
    "worstDefense"
+  ]
+ },
+ "previousBuild": {
+  "generatedAt": "2026-12-08T13:41:41.447Z",
+  "finalized": true,
+  "order": [
+   14,
+   13,
+   12,
+   2,
+   6,
+   9,
+   11,
+   4,
+   1,
+   5,
+   10,
+   3
   ]
  }
 }
